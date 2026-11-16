@@ -1,9 +1,9 @@
 class Suhyeok < Formula
   desc "Command local Claude Code and Codex sessions from a pixel RPG guild hall"
   homepage "https://github.com/oyhoyhk/suhyeok"
-  url "https://github.com/oyhoyhk/suhyeok/releases/download/v0.2.4/suhyeok-0.2.4-arm64.zip"
-  sha256 "a360526b7265f0b128aaa62eca5154c40a77b6a4a1964b25f2c3c570f4115eb0"
-  version "0.2.4"
+  url "https://github.com/oyhoyhk/suhyeok/releases/download/v0.2.5/suhyeok-0.2.5-arm64.zip"
+  sha256 "45cfc20a219f1190e2150758c30b756235b93441151d25a53980a989e61f50d5"
+  version "0.2.5"
 
   depends_on arch: :arm64
   depends_on "cloudflared"
